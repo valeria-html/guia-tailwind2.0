@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!-- Indica que el documento es HTML5 -->
+<html lang="es">
+<!-- Inicio del documento HTML, especificando que el idioma es español -->
+<head>
+<meta charset="UTF-8">
+<!-- Define la codificación de caracteres como UTF-8 para permitir caracteres especiales como ñ y tildes -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tailwind Rápido </title>
+<!-- Título que aparecerá en la pestaña del navegador -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Importa Tailwind CSS desde su CDN, lo que permite usar todas sus clases sin instalación previa -->
+</head>
+<body class="bg-yellow-200 sm:bg-green-200 md:bg-blue-200 lg:bg-red-100 p-4 text-white min-h-screen p-6">
+<!-- bg-gray-100: establece un fondo gris claro
+p-6: agrega un padding (relleno interno) de 1.5rem en todo el cuerpo de la página -->
+
+<h1 class="text-5xl font-bold italic text-center text-rose-900 ">
+<!-- text-3xl: tamaño de fuente grande
+font-bold: texto en negrita
+text-center: centra el texto horizontalmente
+text-blue-600: color de texto azul con tono 600 -->
+Hola Tailwind
+</h1>
+
+<div class="flex justify-between items-center bg-lime-200 p-3">
+    <span>Izquierda</span>
+    <span>Derecha</span>
+</div>
+
+<div class="grid grid-cols-3 gap-10 ">
+  <div class="bg-green-200 p-5 rounded-lg  hover:bg-lime-900">1</div>
+  <div class="bg-green-300 p-5 rounded-lg  hover:bg-lime-900">2</div>
+  <div class="bg-green-400 p-5 rounded-lg  hover:bg-lime-900">3</div>
+</div>
+
+<p class="text-4xl text-rose-800 font-semibold  text-center text-yellow-600 sm:text-green-600 md:text-blue-600 lg:text-red-700 p-4">Buenas tardes</p>
+<p class="text-xl  italic text-pink-800 text-center  text-yellow-600 sm:text-green-600 md:text-blue-600 lg:text-red-700 p-4 ">Ten un buen día!</p>
+
+
+
+<button class="mt-4 bg-green-500 hover:bg-green-300 text-white px-4 py-2 rounded-lg">
+<!-- mt-4: margen superior de 1rem
+bg-green-500: fondo verde tono 500
+hover:bg-green-600: cambia el fondo a verde más oscuro al pasar el cursor
+text-white: texto en color blanco
+px-4: padding horizontal de 1rem
+
+GFPI-F-135 V04
+
+py-2: padding vertical de 0.5rem
+rounded-lg: bordes redondeados grandes -->
+Click aquí
+</button>
+</body>
+</html>
